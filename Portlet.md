@@ -59,6 +59,8 @@ core/portlet-parent/wicketstuff-portlet-examples folder
 
 [Apache Wicket 7 examples as portlets](../../core/tree/master/portlet-parent/wicketstuff-portlet-examples)
 
+[Apache Wicket 6 examples as portlets](../../core/tree/wicket-6.x/portlet-parent/wicketstuff-portlet-examples)
+
 
 
  
