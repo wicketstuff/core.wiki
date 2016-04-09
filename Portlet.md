@@ -52,5 +52,12 @@ In order to be able to download SNAPSHOT releases dependencies add the following
     </repository>
 </repositories>
 ```
+# Wicket examples as portlets
+
+By downloading the wicketstuff core project you can find portlet examples for liferay portal in
+core/portlet-parent/wicketstuff-portlet-examples folder
+[Apache Wicket 7 examples as portlets](../../tree/master/portlet-parent/wicketstuff-portlet-examples)
+
+
 
  
