@@ -6,7 +6,7 @@ The wicketstuff-portlet project provides implementations of the technology neede
 
 The wicketstuff-portlet is functional with the following versions of Apache Wicket framework
 * 6.22.0 
-* 7.3.0-SNAPSHOT 
+* 7.3.0 
 
 # Usage
 
