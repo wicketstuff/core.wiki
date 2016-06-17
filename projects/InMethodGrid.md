@@ -11,7 +11,7 @@ Here is how it might look:
 
 [[/projects/images/inmethod-grid/inmethod-grid-screenshot.png]]
 
-A possible alternative to this component is the Wicket Stuff Table component.
+A possible alternative to this component are the Wicket Stuff DataTables and EditableGrid components.
 
 # Maven Artifacts
 
