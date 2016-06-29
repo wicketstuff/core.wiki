@@ -110,11 +110,9 @@ Please send an email to the wicket developer mailing list with a subject of  **W
 ## Current build status (Build Server)
 **New** build server: The current status of a build can be watched on Travis CI: https://travis-ci.org/wicketstuff/core/builds 
 
+Travis is automatically triggered after every change in the git repository and also deploys the snapshot-artifacts to the maven repositories.
+
 Because the project is public there is no login required.
-
-While Travis is automatically triggered after every change in the git repository and also deploys the snapshot-artifacts to the maven repositories there is currently as an addition a Jenkins instance running under http://37.120.169.104/jenkins/job/wicketstuff/ which builds daily the Wicketstuff master branch along with the Maven-site and different reports (like Findbugs, CPD, code coverage, etc.)
-
-**Outdated** build server: http://ci.wicketstuff.org (any developer with commit access can login if the user is a public member in the wicketstuff organization.)
 
 ## Release Message
 
