@@ -325,8 +325,8 @@ The release version will match the current wicket release if the wicket release 
 * [[ SpringReference | SpringReference ]] - Alternative to @SpringBean for integrating wicket with spring.
 * [[ Stateless | Stateless ]]
 * [[ Theme | Theme ]]
-* [[ Tiny MCE 3 | TinyMCE3 ]] - Adds support for WYSIWYG editing (using [TinyMCE](www.tinymce.com/) 3) to Wicket
-* [[ Tiny MCE 4 | TinyMCE4 ]] - Adds support for WYSIWYG editing (using [TinyMCE](www.tinymce.com/) 4) to Wicket
+* [[ Tiny MCE 3 | TinyMCE3 ]] - Adds support for WYSIWYG editing (using [TinyMCE](http://www.tinymce.com/) 3) to Wicket
+* [[ Tiny MCE 4 | TinyMCE4 ]] - Adds support for WYSIWYG editing (using [TinyMCE](http://www.tinymce.com/) 4) to Wicket
 * [[ Twitter | Twitter ]] - Contains Wicket components and behaviors to use the Twitter widgets.
 * [[ UI Serializer | UISerializer ]]
 * [[ UrlFragment | UrlFragment ]] - Bookmarkable AJAX components.
