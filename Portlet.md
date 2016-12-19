@@ -19,7 +19,7 @@ In your pom.xml add the following dependency
    <groupId>org.wicketstuff</groupId>
    <artifactId>wicketstuff-portlet</artifactId>
    <version>6.0-SNAPSHOT</version>
-   <!--<version>7.3.0-SNAPSHOT</version>-->
+   <!--<version>7.0-SNAPSHOT</version>-->
 </dependency>
 ```
 In order to be able to download SNAPSHOT releases dependencies add the following in your pom.xml
