@@ -197,7 +197,7 @@ video.add(track);
 add(video);
 ```
 
-##WebRTC API (Wicketstuff 7.0.0-M6)
+## WebRTC API (Wicketstuff 7.0.0-M6)
 
 In order to use the integration of WebRTC you have to process the following steps which are required for the data transfer / the communication layer. There are two servers required to communicate. The first is the STUN / TURN server so that the clients can communicate even if they are behind a NAT. The second is a signal server which provides a websocket layer so that the client can update data of other clients. For default the public google STUN server is used stun.l.google.com:19302. 
 
