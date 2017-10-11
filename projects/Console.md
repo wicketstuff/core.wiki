@@ -2,7 +2,7 @@
 
 Wicket Console provides support for executing code dynamically (at runtime). The main goal is to provide capabilities to inspect, debug and modify state and behavior of the application during development and testing. Wicket Console currently supports Groovy, Clojure, Scala and Jython.
 
-Using Wicket Console is as easy as simply adding `GroovyScriptEnginePanel` (same for Scala, Clojure and Jython) to a page. This panel consists of a simple form where source code can be entered and executed. Output and return value will then be displayed in response. For examples with source code see [[http://wicketconsole.appspot.com]].
+Using Wicket Console is as easy as simply adding `GroovyScriptEnginePanel` (same for Scala, Clojure and Jython) to a page. This panel consists of a simple form where source code can be entered and executed. Output and return value will then be displayed in response.
 
 Here's a list of possible applications of Wicket Console, which are also available as pre packaged templates:
 
