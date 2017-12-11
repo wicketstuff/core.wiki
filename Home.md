@@ -275,6 +275,7 @@ The release version will match the current wicket release if the wicket release 
 * [[ Flot | Flot ]]
 * [[ GAE Initializer | Google AppEngine Initializer ]] - Auto-configures a Wicket application to be runable at Google AppEngine.
 * [[Google Charts | GoogleCharts]] - Allows creation of charts using the Google Chart API.
+* [[Google Charts (Loader API)| GoogleCharts-Loader-API]] - Allows creation of charts using the actual Google Chart API.
 * [[Google Maps v2 | GMap2 ]]
 * [[Google Maps v3 | GMap3]] - Component for using Google Maps v3 in Wicket 6 applications.
 * [[Html5 | Html5 ]] - Some simple components and behaviors to support HTML5.
