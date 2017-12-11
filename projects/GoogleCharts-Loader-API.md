@@ -96,6 +96,7 @@ The API does not try to hide the Google API, instead it gives just a way to buil
 ```
 
 ## Result
+[[/projects/images/gcharts/quickchartpie.png]]
 ![pizza pie chart](/projects/images/gcharts/quickchartpie.png)
 
 # Project Maintainers
