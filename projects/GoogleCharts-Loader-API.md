@@ -6,17 +6,17 @@ Note: At the moment _there are two Google Chart projects in wicketstuff_ with th
 
     The first one, realized and based on the [[Image API|https://developers.google.com/chart/image/]], which was deprecated in 2012. See wiki page [[GoogleCharts]] for this.
 
-1. gcharts
+1. gchart
 
-    The second and newer one, realized and based on the actual [[Loader API|https://developers.google.com/chart/]]. **gcharts is the one this pages deals with**.
+    The second and newer one, realized and based on the actual [[Loader API|https://developers.google.com/chart/]]. **gchart is the one this pages deals with**.
 
 The Google Charts Project allows creation of charts using the [[Google Chart API | http://code.google.com/apis/chart/ ]].
 
 # Maven Artifacts
 
-* gcharts-parent
-* gcharts
-* gcharts-examples
+* gchart-parent
+* gchart
+* gchart-examples
 
  
 # Documentation
@@ -29,7 +29,7 @@ The API does not try to hide the Google API, instead it gives just a way to buil
 ```xml
 <dependency>
     <groupId>org.wicketstuff</groupId>
-    <artifactId>gcharts</artifactId>
+    <artifactId>gchart</artifactId>
     <version>7.9.0</version>
 </dependency>
 
@@ -40,7 +40,7 @@ The API does not try to hide the Google API, instead it gives just a way to buil
 ```xml
 <dependency>
     <groupId>org.wicketstuff</groupId>
-    <artifactId>gcharts</artifactId>
+    <artifactId>gchart</artifactId>
     <version>8.0.0-SNAPSHOT</version>
 </dependency>
 
@@ -96,7 +96,10 @@ The API does not try to hide the Google API, instead it gives just a way to buil
 ```
 
 ## Result
-![pizza pie chart](/projects/images/gcharts/quickchartpie.png)
+
+[[/projects/images/gchart/quickchartpie.png]]
+
+![pizza pie chart](/projects/images/gchart/quickchartpie.png)
 
 # Project Maintainers
 
