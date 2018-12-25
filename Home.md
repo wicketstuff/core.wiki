@@ -336,3 +336,4 @@ The release version will match the current wicket release if the wicket release 
 * [[ YAV | YAV ]]
 * [[YUI | YUI ]]
 * [[Whiteboard | Whiteboard ]] - Whiteboard which provides drawing and synchronization capabilities
+* [[quickview  | quickview ]] -library that provides repeaters that support partial updates
