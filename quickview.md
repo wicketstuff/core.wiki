@@ -1,9 +1,11 @@
+This library contains repeaters which support partial updates in ajax use case.
+
 QuickView is a wicket component(RepeatingView) , it lets you add or remove the rows without the need to re-render the whole repeater again in ajax use cases.the way of using QuickView is almost like DataView.
 
 QuickGridView renders items in rows and columns in table/grid format. It also lets you add or remove the rows without the need to re-render the whole repeater again in ajax use cases. The way of using QuickGridView is almost like GridView.
 
 
-**Include your maven project**
+**Include in your maven project**
    
        <dependency>
             <groupId>org.wicketstuff</groupId>
