@@ -41,8 +41,7 @@ Fifth we change all of the pom versions to be **6.20.0**:
 
 
 ```text
-mvn -DnewVersion=6.20.0 versions:set
-mvn -DnewVersion=6.20.0 versions:commit
+mvn versions:set -DgenerateBackupPoms=false -DnewVersion=6.20.0
 ```
 
 Sixth we check if there are any snapshot dependencies:
