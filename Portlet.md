@@ -72,8 +72,6 @@ In the portlet world, a request has distinct lifecycle phases for processing use
 ### Resource Request
 ![enter image description here](https://lh3.googleusercontent.com/-RrpQUrQcEKE/V-uUJI4A7pI/AAAAAAAAARk/vy1iPP2lVPgDcIkvQmkKFaFuQsTEoU44wCLcB/s0/portlet-resource-request.jpg "portlet-resource-request.jpg")
 
-
-# The wicket portlet bridge
 The bridge between the Portlet world requests and the internal Wicket engine is the WicketPortlet class.
 
 The following diagram shows how the wicket portlet bridge handles a portlet request. 
