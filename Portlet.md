@@ -64,13 +64,6 @@ core/portlet-parent/wicketstuff-portlet-examples folder
 The wicket portlet bridge is a component that sits between the portlet environment and an apache wicket application. It’s responsible for bridging the differences between the portlet environment and the environment in which the wicket application is designed to execute.
 
 In the portlet world, a request has distinct lifecycle phases for processing user actions and rendering a response, whereas in the web application world, action processing and response generation are part of a single request lifecycle phase. Also, in the web application world, the response to a request is a complete web page, whereas in the portlet world, the response is a markup fragment that’s handed over to the portal server, which renders the portal page.
-### Action and Render Request
-![enter image description here](https://lh3.googleusercontent.com/-8K2dRotLik8/V-uTxv0Nc6I/AAAAAAAAARc/E4QouKQKr7s9W1SW3Wk1TEXwCUGmr5A0wCLcB/s0/portlet-render-action.jpg "portlet-render-action.jpg")
-
-![enter image description here](https://lh3.googleusercontent.com/-MZxJYysQYo4/V-uUP29nQeI/AAAAAAAAARs/qKh0enIfankGZBv-KLfA_-7Xnhc72-20gCLcB/s0/Untitled.jpg "Untitled.jpg")
-
-### Resource Request
-![enter image description here](https://lh3.googleusercontent.com/-RrpQUrQcEKE/V-uUJI4A7pI/AAAAAAAAARk/vy1iPP2lVPgDcIkvQmkKFaFuQsTEoU44wCLcB/s0/portlet-resource-request.jpg "portlet-resource-request.jpg")
 
 The bridge between the Portlet world requests and the internal Wicket engine is the WicketPortlet class.
 
