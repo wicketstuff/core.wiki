@@ -11,7 +11,7 @@ To use one of these you have to configure Wicket by providing a customized IPage
 ```java
 application.setPageManagerProvider(new DefaultPageManagerProvider(application) {
   protected IPageStore newPersistentStore() {
-    return new IgniteDataStore("test", Ignition.start());
+    return new IgniteDataStore(application.getName(), Ignition.start());
   }
 });
 ```
