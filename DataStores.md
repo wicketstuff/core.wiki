@@ -1,10 +1,20 @@
-# Implementations of [IDataStore](https://github.com/apache/wicket/blob/master/wicket-core/src/main/java/org/apache/wicket/pageStore/IDataStore.java?source=cc) interface
+# Implementations of [IPageStore](https://github.com/apache/wicket/blob/master/wicket-core/src/main/java/org/apache/wicket/pageStore/IPageStore.java) interface
 ##  Overview
 
-By default Wicket provides [DiskDataStore.java](https://github.com/apache/wicket/blob/master/wicket-core/src/main/java/org/apache/wicket/pageStore/DiskDataStore.java?source=cc) that persists serialized stateful pages in the local disk storage.
+By default Wicket provides [DiskPageStore.java](https://github.com/apache/wicket/blob/master/wicket-core/src/test/java/org/apache/wicket/pageStore/DiskPageStoreTest.java) that persists stateful pages serialized in the local disk storage.
 When the application is heavily used this may lead to performance regressions.
 
 The modules provided by this project aim to provide better implementations which store the data in memory and may provide replication facilities.
+
+To use one of these you have to configure Wicket by providing a customized IPageManager, e.g. using Ignite as the persistent manager:
+
+```java
+application.setPageManagerProvider(new DefaultPageManagerProvider(application) {
+  protected IPageStore newPersistentStore() {
+    return new IgniteDataStore("test", Ignition.start());
+  }
+});
+```
 
 ## Modules
 
