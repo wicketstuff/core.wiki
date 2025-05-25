@@ -57,7 +57,14 @@ Seventh we build the release artifacts and stage them through `central.sonatype.
 A) Build the core artifacts
 
 ```text
+MAVEN_OPTS=-Xmx512m mvn -DperformRelease=true -Pdo-publish,central-release [-Dgpg.passphrase=yourGpgPassPhrase] clean deploy
+```
+
+Please NOTE command to release `wicket-9.x` differs:
+```text
 MAVEN_OPTS=-Xmx512m mvn -DperformRelease=true [-Dgpg.passphrase=yourGpgPassPhrase] clean deploy
+
+MAVEN_OPTS=-Xmx512m mvn -DperformReleaseGoogleCode=true [-Dgpg.passphrase=yourGpgPassPhrase] clean deploy
 ```
 
 Eight we commit any changes to the local **core-10.6.0** stable branch and tag the release:
