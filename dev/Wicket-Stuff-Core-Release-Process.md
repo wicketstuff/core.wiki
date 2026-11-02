@@ -20,6 +20,12 @@ Make sure that your ~/.m2/settings.xml contains your credentials to deploy to ht
 </server>
 ```
 
+
+***
+**IMPORTANT!** ensure `wicket-webjars`, `wicket-bootstrap-core` and `jquery-selectors` were released!
+
+***
+
 ## First we set the start point on the current 10.x branch:
 
 `git checkout master`
