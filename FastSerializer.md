@@ -1,3 +1,5 @@
+> **Deprecated:** this page is no longer maintained, and the Fast 1.x serializer is not part of the current Wicket Stuff releases. Its successor is documented at **[wicketstuff.org/modules/serializer-fast2/](https://wicketstuff.org/modules/serializer-fast2/)**.
+
 Fast Wicket Serializer Project
 ===
 

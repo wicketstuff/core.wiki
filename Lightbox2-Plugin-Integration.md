@@ -1,5 +1,33 @@
-# Lightbox2
+> **Deprecated:** this page is no longer maintained. The current documentation is at **[wicketstuff.org/modules/lightbox2/](https://wicketstuff.org/modules/lightbox2/)**.
 
-This page has moved to **[wicketstuff.org/modules/lightbox2/](https://wicketstuff.org/modules/lightbox2/)**.
+## Overview
+(from [[http://www.jqplot.com/]])
 
-The Wicket Stuff documentation now lives in the `docs/` folders of [wicketstuff/core](https://github.com/wicketstuff/core) and is published on [wicketstuff.org](https://wicketstuff.org). This wiki is no longer maintained.
+Lightbox is a simple, unobtrusive script used to overlay images on top of the current page. It's a snap to setup and works on all modern browsers
+
+### Example:
+### Java Code:
+```java
+add(new LightboxPanel("lightbox", "images/image-1.jpg", "images/thumb-1.jpg"))
+```
+### HTML:
+```html
+<wicket:container wicket:id="lightbox"></wicket:container>
+```
+
+
+With Resource Reference:
+### Java Code:
+```java
+ResourceReference image = new PackageResourceReference(HomePage.class,
+			"resources/image-1.jpg");
+ResourceReference thumbnail = new PackageResourceReference(HomePage.class,
+			"resources/thumb-1.jpg");
+add(new LightboxLink("link", image).add(new Image("image", thumbnail)));
+```
+### HTML:
+```html
+<a wicket:id="link" href="images/image-1.jpg" rel="lightbox" title="Lightbox with ResourceReference"> 
+	<img wicket:id="image" alt="ResourceReference" />
+</a>
+```

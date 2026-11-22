@@ -1,3 +1,5 @@
+> **Deprecated:** this page is no longer maintained, and this module is not part of the current Wicket Stuff releases. The current modules and their documentation are at **[wicketstuff.org/#modules](https://wicketstuff.org/#modules)**.
+
 # Datatable Autocomplete Project
 ##  Overview
 The Datatable autocomplete project provides a search data structure known as a [[Trie| http://en.wikipedia.org/wiki/Trie]] that allows AJAX searches on large datasets fast.

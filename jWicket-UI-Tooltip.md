@@ -1,3 +1,5 @@
+> **Deprecated:** this page is no longer maintained, and this module is not part of the current Wicket Stuff releases. The current modules and their documentation are at **[wicketstuff.org/#modules](https://wicketstuff.org/#modules)**.
+
 # About
 This is an integration of the jQuery UI tooltip widget. This Wicket Behavior will generate the JavaScript needed to provide a Wicket Component with a jQuery UI tooltip (v. 1.10.3).  
 **Note that jQuery UI 1.10.3 depends on jQuery 1.6+**

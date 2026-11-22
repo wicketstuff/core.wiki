@@ -1,3 +1,5 @@
+> **Deprecated:** this page is no longer maintained, and this module is not part of the current Wicket Stuff releases. The current modules and their documentation are at **[wicketstuff.org/#modules](https://wicketstuff.org/#modules)**.
+
 # Console Project
 
 Wicket Console provides support for executing code dynamically (at runtime). The main goal is to provide capabilities to inspect, debug and modify state and behavior of the application during development and testing. Wicket Console currently supports Groovy, Clojure, Scala and Jython.

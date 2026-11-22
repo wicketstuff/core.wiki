@@ -1,5 +1,15 @@
-# FST Serializer
+> **Deprecated:** this page is no longer maintained. The current documentation is at **[wicketstuff.org/modules/serializer-fast2/](https://wicketstuff.org/modules/serializer-fast2/)**.
 
-This page has moved to **[wicketstuff.org/modules/serializer-fast2/](https://wicketstuff.org/modules/serializer-fast2/)**.
+Fast 2 Wicket Serializer Project
+===
 
-The Wicket Stuff documentation now lives in the `docs/` folders of [wicketstuff/core](https://github.com/wicketstuff/core) and is published on [wicketstuff.org](https://wicketstuff.org). This wiki is no longer maintained.
+A Wicket Serializer using the Fast 2 (FST) library.
+
+Fast Serialization reimplements Java Serialization with focus on speed, size and compatibility.
+
+This allows the use of FST with minimal code change.
+
+Fast 2 is a complete rewrite of Fast based on JDK 7.
+
+Fast website: http://ruedigermoeller.github.io/fast-serialization/
+Fast on Github: https://github.com/RuedigerMoeller/fast-serialization

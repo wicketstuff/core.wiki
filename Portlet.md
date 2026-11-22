@@ -1,3 +1,5 @@
+> **Deprecated:** this page is no longer maintained, and this module is not part of the current Wicket Stuff releases. The current modules and their documentation are at **[wicketstuff.org/#modules](https://wicketstuff.org/#modules)**.
+
 # Wicketstuff Portlet
 
 The wicketstuff-portlet project provides implementations of the technology needed to expose a Wicket application as a portlet within a Portlet 2.0 enviroment.

@@ -1,5 +1,20 @@
-# Tag-it Autocomplete
+> **Deprecated:** this page is no longer maintained. The current documentation is at **[wicketstuff.org/modules/autocomplete-tagit/](https://wicketstuff.org/modules/autocomplete-tagit/)**.
 
-This page has moved to **[wicketstuff.org/modules/autocomplete-tagit/](https://wicketstuff.org/modules/autocomplete-tagit/)**.
+This project is an integration between [Apache Wicket](http://wicket.apache.org/) and Tag It (http://aehlke.github.com/tag-it/) - an extension of JQuery UI autocomplete component.
 
-The Wicket Stuff documentation now lives in the `docs/` folders of [wicketstuff/core](https://github.com/wicketstuff/core) and is published on [wicketstuff.org](https://wicketstuff.org). This wiki is no longer maintained.
+# Usage
+Add an instance of org.wicketstuff.tagit.TagItTextField to your form.
+For example:
+
+    form.add(new TagItTextField<String>("tagit", Model.of("")) {
+
+            @Override
+            protected Iterable<String> getChoices(String input) {            
+                return suggestService.getSuggestions(input);
+            }
+    });
+TagItTextField.getChoices(String) method implementation should return a collection of possible choices for the passed input from the user.
+
+After submit the form component value is a comma separated list of all chosen values. 
+
+To modify the default TagIt configuration you should override org.wicketstuff.tagit.TagItAjaxBehavior.getTagItConfig(). 

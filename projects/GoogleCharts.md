@@ -1,3 +1,5 @@
+> **Deprecated:** this page is no longer maintained, and this module is not part of the current Wicket Stuff releases. For Google Charts, see **[wicketstuff.org/modules/gchart/](https://wicketstuff.org/modules/gchart/)**.
+
 # Google Charts Project
 
 The Google Charts Project allows creation of charts using the [[Google Chart API | http://code.google.com/apis/chart/ ]].

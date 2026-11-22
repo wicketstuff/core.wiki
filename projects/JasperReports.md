@@ -1,5 +1,5 @@
-# JasperReports
+> **Deprecated:** this page is no longer maintained. The current documentation is at **[wicketstuff.org/modules/jasperreports/](https://wicketstuff.org/modules/jasperreports/)**.
 
-This page has moved to **[wicketstuff.org/modules/jasperreports/](https://wicketstuff.org/modules/jasperreports/)**.
+# Jasper Reports Project
 
-The Wicket Stuff documentation now lives in the `docs/` folders of [wicketstuff/core](https://github.com/wicketstuff/core) and is published on [wicketstuff.org](https://wicketstuff.org). This wiki is no longer maintained.
+TODO

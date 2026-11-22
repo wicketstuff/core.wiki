@@ -1,5 +1,5 @@
-# Apache Shiro
+> **Deprecated:** this page is no longer maintained. The current documentation is at **[wicketstuff.org/modules/shiro-security/](https://wicketstuff.org/modules/shiro-security/)**.
 
-This page has moved to **[wicketstuff.org/modules/shiro-security/](https://wicketstuff.org/modules/shiro-security/)**.
+# Shiro Security Project
 
-The Wicket Stuff documentation now lives in the `docs/` folders of [wicketstuff/core](https://github.com/wicketstuff/core) and is published on [wicketstuff.org](https://wicketstuff.org). This wiki is no longer maintained.
+TODO
