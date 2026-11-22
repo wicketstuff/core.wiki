@@ -1,2 +1,5 @@
-This project provides support to implement REST API/services in much the same way as we do it with Spring MVC or with the standard JAX-RS.
-For further details and user documentation see [project page](https://github.com/wicketstuff/core/tree/master/wicketstuff-restannotations-parent).
+# REST Annotations
+
+This page has moved to **[wicketstuff.org/modules/wicketstuff-restannotations/](https://wicketstuff.org/modules/wicketstuff-restannotations/)**.
+
+The Wicket Stuff documentation now lives in the `docs/` folders of [wicketstuff/core](https://github.com/wicketstuff/core) and is published on [wicketstuff.org](https://wicketstuff.org). This wiki is no longer maintained.
